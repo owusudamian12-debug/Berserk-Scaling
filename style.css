@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #590000, #000000);
+    background-attachment: fixed;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+header {
+    background-color: #000000;
+    padding: 25px 15px 0 15px;
+    border-bottom: 3px solid #cc0000;
+}
+
+.title-box {
+    display: inline-block;
+    border-top: 2px solid #cc0000;
+    border-bottom: 2px solid #cc0000;
+    padding: 8px 30px;
+    margin-bottom: 8px;
+}
+
+header h1 {
+    color: #cc0000;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    letter-spacing: 8px;
+    margin: 0;
+}
+
+.subtitle {
+    color: #cccccc;
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 6px 0 22px 0;
+}
+
+/* Navigation Tabs */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+nav a {
+    background-color: #1a0000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 2px solid #800000;
+    border-bottom: none;
+    border-radius: 6px 6px 0 0;
+}
+
+nav a.active {
+    background-color: #cc0000;
+    color: #ffffff;
+    border-color: #cc0000;
+}
+
+/* Card Layout */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 35px 20px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #000000;
+    border: 2px solid #cc0000;
+    border-radius: 8px;
+    width: 275px;
+    padding: 15px;
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 5px;
+    border: 1px solid #800000;
+    background-color: #1a0000;
+}
+
+.card h2 {
+    margin: 12px 0 4px 0;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.role {
+    color: #ff3333;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.bio {
+    color: #cccccc;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0 0 12px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #330000;
+}
+
+.detail {
+    color: #ffffff;
+    font-size: 12px;
+    margin: 0 0 12px 0;
+}
+
+.detail span {
+    color: #ff3333;
+    font-weight: bold;
+}
+
+
+.power-box {
+    background-color: #1a0000;
+    padding: 10px 12px;
+    border-radius: 5px;
+    border-left: 4px solid #cc0000;
+}
+
+.power-box p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.power-box span {
+    color: #ff3333;
+    font-size: 16px;
+}
+
+footer {
+    background-color: #000000;
+    padding: 18px;
+    color: #888888;
+    font-size: 12px;
+    border-top: 2px solid #800000;
+}
